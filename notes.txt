@@ -5,3 +5,5 @@ I am learning Git and GitHub from absolute zero.
 My goal is to become an independent open-source contributor.
 
 I have successfully created my first Git commit.
+
+I am learning how Git branches work.
