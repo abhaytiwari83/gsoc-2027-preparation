@@ -1,0 +1,7 @@
+I am preparing for Google Summer of Code 2027.
+
+I am learning Git and GitHub from absolute zero.
+
+My goal is to become an independent open-source contributor.
+
+I have successfully created my first Git commit.
