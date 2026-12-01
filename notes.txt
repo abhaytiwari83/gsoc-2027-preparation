@@ -1,4 +1,4 @@
-I am preparing for Google Summer of Code 2027.
+I am preparing for GSoC 2027 on the feature branch.
 
 I am learning Git and GitHub from absolute zero.
 
