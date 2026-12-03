@@ -7,3 +7,5 @@ My goal is to become an independent open-source contributor.
 I have successfully created my first Git commit.
 
 I am learning how Git branches work.
+
+I am learning how to collaborate using GitHub.
